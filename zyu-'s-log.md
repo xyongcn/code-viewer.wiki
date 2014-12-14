@@ -17,5 +17,8 @@ xqueue接收消息后grader从其中取出消息，完成评分后将返回消�
 可为评分器创建代码测试环境。
 
 除了代码评分模块以外还创建了html模块(javascript可用，但必须在raw模式下)，javacript模块
-## 4)文档
+
+## 4)edx的html组件支持iframe，可用iframe技术嵌入代码浏览以及修改的页面。
+
+## 5)文档
 
