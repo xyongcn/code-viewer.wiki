@@ -1,4 +1,36 @@
 # 开发交流纪要
+## 20141215-MOOC课题例会纪要
+
+MOOC交流
+
+edx的部署：
+https://github.com/xyongcn/code-viewer/blob/document_by_zyu/%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98
+部署过程中遇到的问题和解决方法；
+
+http://192.168.1.43/courses/BIT/CS101/2014T1/courseware/0b64b532c9f44b2c9c23a87a2b1f8104/048cacc64d7c421590350d19e98bdfc2/
+可以支持外部网页嵌入的例子页面；
+目前支持：iframe、LTI（Javascript：小的学习程序）
+
+LTI
+http://www.imsglobal.org/toolsinteroperability2.cfm
+一个专门用于小的学习程序交互的访问接口规范；
+
+在edx中嵌入函数调用关系图：
+http://192.168.1.37/lxr/call?v=linux-3.5.4&f=real&a=x86_32&path0=*&path1=
+
+http://code.woboq.org/
+https://wiki.mozilla.org/DXR
+
+高峰：
+账号的认证问题的处理：
+
+https://piazza.com/class/hrw6f9rv9q077k
+piazza
+
+下面的工作：
+在github上整理一个完整部署文档，描述可以顺利部署的操作流程；
+生成一个edx的虚拟机映像，尝试放http://www.turnkeylinux.org/上，方便别人使用；
+写在edx中嵌入第三方链接的方法文档（callgraph, woboq, piazza）；
 
 ## 20141208-与张禹交流纪要
 
