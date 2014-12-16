@@ -38,7 +38,8 @@ piazza
 
 下面的工作：
 在github上整理一个完整部署文档，描述可以顺利部署的操作流程；
-生成一个edx的虚拟机映像，尝试放http://www.turnkeylinux.org/上，方便别人使用；
+生成一个edx的虚拟机映像，尝试放http://www.turnkeylinux.org/
+上，方便别人使用；
 写在edx中嵌入第三方链接的方法文档（callgraph, woboq, piazza）；
 
 
