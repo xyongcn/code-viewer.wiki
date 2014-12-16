@@ -1,18 +1,25 @@
 # 开发交流纪要
-## 20141215-MOOC课题例会纪要
+1. <span id="20141208">20141208-与张禹交流纪要</span>
+2. <span id="20141215">20141215-MOOC课题例会纪要</span>
+
+
+
+
+
+## [20141215-MOOC课题例会纪要](#20141208)
 
 MOOC交流
 
-edx的部署：
-https://github.com/xyongcn/code-viewer/tree/master/decument_by_zyu
-部署过程中遇到的问题和解决方法；
+[edx的部署](https://github.com/xyongcn/code-viewer/blob/master/部署文档.md)
 
-http://192.168.1.43/courses/BIT/CS101/2014T1/courseware/0b64b532c9f44b2c9c23a87a2b1f8104/048cacc64d7c421590350d19e98bdfc2/
-可以支持外部网页嵌入的例子页面；
+[可以支持外部网页嵌入的例子页面](http://192.168.1.43/courses/BIT/CS101/2014T1/courseware/0b64b532c9f44b2c9c23a87a2b1f8104/048cacc64d7c421590350d19e98bdfc2/)
+
 目前支持：iframe、LTI（Javascript：小的学习程序）
 
 LTI
+
 http://www.imsglobal.org/toolsinteroperability2.cfm
+
 一个专门用于小的学习程序交互的访问接口规范；
 
 在edx中嵌入函数调用关系图：
@@ -25,6 +32,7 @@ https://wiki.mozilla.org/DXR
 账号的认证问题的处理：
 
 https://piazza.com/class/hrw6f9rv9q077k
+
 piazza
 
 下面的工作：
@@ -32,7 +40,7 @@ piazza
 生成一个edx的虚拟机映像，尝试放http://www.turnkeylinux.org/上，方便别人使用；
 写在edx中嵌入第三方链接的方法文档（callgraph, woboq, piazza）；
 
-## 20141208-与张禹交流纪要
+## [20141208-与张禹交流纪要](#20141215)
 
 https://www.sandbox.edx.org/
 
