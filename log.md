@@ -4,7 +4,7 @@
 MOOC交流
 
 edx的部署：
-https://github.com/xyongcn/code-viewer/blob/document_by_zyu/%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98
+https://github.com/xyongcn/code-viewer/tree/master/decument_by_zyu
 部署过程中遇到的问题和解决方法；
 
 http://192.168.1.43/courses/BIT/CS101/2014T1/courseware/0b64b532c9f44b2c9c23a87a2b1f8104/048cacc64d7c421590350d19e98bdfc2/
