@@ -18,7 +18,10 @@ https://github.com/xyongcn/code-viewer/blob/master/decument_by_zyu/woboq%E5%AE%8
 
 在edx中嵌入一个iframe来访问代码浏览服务器；
 
- <iframe src="http://192.168.1.43:9999/codebrowser" marginwidth="0" marginheight="0" scrolling="yes" frameborder="0" height="1002" width="1002">You need an iFrame capable browser to view this.</iframe>
+     <iframe src="http://192.168.1.43:9999/codebrowser" marginwidth="0" marginheight="0" scrolling="yes"     frameborder="0" height="1002" width="1002">
+You need an iFrame capable browser to view this.
+</iframe>
+
 
 下面的工作：
 把代码浏览服务改成x-block；
