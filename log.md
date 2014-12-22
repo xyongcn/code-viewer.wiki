@@ -2,8 +2,31 @@
 * <a href = "#1">[1. 20141208-与张禹交流纪要] </a>
 * <a href = "#2">[2. 20141215-MOOC课题例会纪要] </a>
 
+20141222－MOOC课题交流
 
+张禹：
+源代码浏览的例子
+https://github.com/chyyuu/ucore_plus
 
+代码浏览的处理过程：
+下载代码
+生成浏览页面目录
+代码浏览服务是用python提供的一个服务器端口（所有学生的代码只需要一个公知的端口）
+https://github.com/xyongcn/code-viewer/blob/master/decument_by_zyu/woboq%E5%AE%89%E8%A3%85.md
+在edx中嵌入一个iframe来访问代码浏览服务器；
+ <iframe src="http://192.168.1.43:9999/codebrowser" marginwidth="0" marginheight="0" scrolling="yes" frameborder="0" height="1002" width="1002">You need an iFrame capable browser to view this.</iframe>
+
+下面的工作：
+把代码浏览服务改成x-block；
+尝试访问github上的代码浏览例子；
+https://github.com/chyyuu/ucore_plus
+在gitweb和edx上尝试使用第三方的认证系统gmail；(郭旭、张禹)
+
+郭旭：
+git的认证机制：ssh、http
+
+下面的工作：
+尝试在git中使用第三方的oauth身份认证机制；如果不行，尝试关联git与edx的身份认证；
 
 
 ## <a name="2"> 20141215-MOOC课题例会纪要 </a>
