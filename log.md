@@ -15,8 +15,11 @@ x-block:已有一个可以工作的code viewer模块；
 
 下面的工作：
 配置用QQ账号进行edx的认证；
+
 在git上形成身份认证配置的帮助文档；
+
 给出一个有身份认证的code viewer的x-block模块；（张禹）
+
 给出一个有身份认证的docker的x-block模块，在第一次执行时建立git与edx的关联；（郭旭）
 
 ## <a name="3"> 20141222－MOOC课题交流 </a>
@@ -27,7 +30,9 @@ https://github.com/chyyuu/ucore_plus
 
 代码浏览的处理过程：
 下载代码
+
 生成浏览页面目录
+
 代码浏览服务是用python提供的一个服务器端口（所有学生的代码只需要一个公知的端口）
 
 https://github.com/xyongcn/code-viewer/blob/master/decument_by_zyu/woboq%E5%AE%89%E8%A3%85.md
@@ -39,8 +44,10 @@ https://github.com/xyongcn/code-viewer/blob/master/decument_by_zyu/woboq%E5%AE%8
 
 下面的工作：
 把代码浏览服务改成x-block；
+
 尝试访问github上的代码浏览例子；
 https://github.com/chyyuu/ucore_plus
+
 在gitweb和edx上尝试使用第三方的认证系统gmail；(郭旭、张禹)
 
 郭旭：
@@ -82,8 +89,10 @@ piazza
 
 下面的工作：
 在github上整理一个完整部署文档，描述可以顺利部署的操作流程；
+
 生成一个edx的虚拟机映像，尝试放http://www.turnkeylinux.org/
 上，方便别人使用；
+
 写在edx中嵌入第三方链接的方法文档（callgraph, woboq, piazza）；
 
 
