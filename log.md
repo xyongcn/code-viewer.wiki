@@ -90,17 +90,19 @@ gmail需要翻墙,微信python-social-auth暂无支持的文件,选取qq作为�
 [函数调用关系图链接](http://192.168.1.37/lxr/call?v=linux-3.5.4&f=real&a=x86_32&path0=*&path1=)
 
 4.代码浏览工具
+
 [woboq](http://code.woboq.org/)
 
 [mozilla](https://wiki.mozilla.org/DXR)
 
-5.讨论区  piazza(https://piazza.com/class/hrw6f9rv9q077k)
+5.讨论区  [piazza](https://piazza.com/class/hrw6f9rv9q077k)
 
 
 6.账号的认证问题的处理(高峰)
 
 
 7.下面的工作：
+
 1.  在github上整理一个完整部署文档，描述可以顺利部署的操作流程；
 
 2.  生成一个edx的虚拟机映像，尝试放[turkey](http://www.turnkeylinux.org/)
@@ -115,6 +117,7 @@ https://www.sandbox.edx.org/
 
 下面的工作：
 1.搭一个edX的环境；
+
 [参考链接](http://www.ibm.com/developerworks/cn/cloud/library/cl-openedx-softlayer-app/index.html)
 
 提供一台Linux12.04的虚拟机；
