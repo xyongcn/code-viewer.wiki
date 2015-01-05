@@ -45,37 +45,30 @@ gmail需要翻墙,微信python-social-auth暂无支持的文件,选取qq作为�
 
 ## <a name="3"> 20141222－MOOC课题交流 </a>
 
-张禹：
-源代码浏览的例子
-https://github.com/chyyuu/ucore_plus
+1.代码浏览的处理过程：
+  1.下载代码
 
-代码浏览的处理过程：
-下载代码
+  2.生成浏览页面目录(需先生成编译命令的json文件)
 
-生成浏览页面目录(需先生成编译命令的json文件)
+  3.在服务器上存有浏览页面的目录
 
-在服务器上存有浏览页面的目录
+  [代码浏览文件生成方法](https://github.com/xyongcn/code-viewer/blob/master/decument_by_zyu/woboq%E5%AE%89%E8%A3%85.md)
 
-[代码浏览文件生成方法](https://github.com/xyongcn/code-viewer/blob/master/decument_by_zyu/woboq%E5%AE%89%E8%A3%85.md)
-
-在edx中嵌入一个iframe来访问代码浏览服务器；
+2.在edx中嵌入一个iframe来访问代码浏览服务器；
 
      <iframe src="http://192.168.1.43:9999/codebrowser" marginwidth="0" marginheight="0" scrolling="yes"     frameborder="0" height="1002" width="1002"></iframe>
 
 
-下面的工作：
-把代码浏览服务改成x-block；
+3.下面的工作：
+  1.把代码浏览服务改成x-block；
 
-尝试访问github上的代码浏览例子；
-https://github.com/chyyuu/ucore_plus
+  2.尝试访问github上的代码浏览例子；
+  [ucore在github上的链接](https://github.com/chyyuu/ucore_plus)
 
-在gitweb和edx上尝试使用第三方的认证系统gmail；(郭旭、张禹)
+  3.在gitweb和edx上尝试使用第三方的认证系统gmail；(郭旭、张禹)
+    git的认证机制：ssh、http（郭旭）
 
-郭旭：
-git的认证机制：ssh、http
-
-下面的工作：
-尝试在git中使用第三方的oauth身份认证机制；如果不行，尝试关联git与edx的身份认证；
+  4.尝试在git中使用第三方的oauth身份认证机制；如果不行，尝试关联git与edx的身份认证；
 
 
 ## <a name="2"> 20141215-MOOC课题例会纪要 </a>
