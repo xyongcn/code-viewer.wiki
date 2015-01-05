@@ -1,5 +1,5 @@
 # 开发交流纪要
-* <a href = "#1">[1. 20141208-与张禹交流纪要] </a>
+* <a href = "#1">[1. 20141208-MOOC课题例会纪要] </a>
 * <a href = "#2">[2. 20141215-MOOC课题例会纪要] </a>
 * <a href = "#3">[3. 20141222-MOOC课题例会纪要] </a>
 * <a href = "#4">[4. 20141229-MOOC课题例会纪要] </a>
@@ -52,11 +52,11 @@ https://github.com/chyyuu/ucore_plus
 代码浏览的处理过程：
 下载代码
 
-生成浏览页面目录
+生成浏览页面目录(需先生成编译命令的json文件)
 
-代码浏览服务是用python提供的一个服务器端口（所有学生的代码只需要一个公知的端口）
+在服务器上存有浏览页面的目录
 
-https://github.com/xyongcn/code-viewer/blob/master/decument_by_zyu/woboq%E5%AE%89%E8%A3%85.md
+[代码浏览文件生成方法](https://github.com/xyongcn/code-viewer/blob/master/decument_by_zyu/woboq%E5%AE%89%E8%A3%85.md)
 
 在edx中嵌入一个iframe来访问代码浏览服务器；
 
