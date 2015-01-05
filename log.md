@@ -4,7 +4,17 @@
 * <a href = "#3">[3. 20141222-MOOC课题例会纪要] </a>
 * <a href = "#4">[3. 20141229-MOOC课题例会纪要] </a>
 
+## <a name="4"> 20150105－MOOC课题交流 </a>
 
+woboq的x-block已可以工作；
+
+下面的工作：
+向勇建一个gitlab的虚拟机，用作x-block的代码存储；
+http://www.turnkeylinux.org/gitlab
+向勇找IP地址来做QQ的身份认证；
+写有身份认证的gitlab的x-block插件；
+在x-block中加全屏功能；
+熟悉郭旭的docker创建和管理；
 ## <a name="4"> 20141229－MOOC课题交流 </a>
 第三方登录选择:
 gmail
