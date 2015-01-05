@@ -7,9 +7,10 @@
 
 ## <a name="5"> 20150105-MOOC课题例会纪要 </a>
 
-woboq的x-block已可以工作；
+上周总结:woboq的x-block已可以工作；
 
 下面的工作：
+
 1.向勇建一个gitlab的虚拟机，用作x-block的代码存储；
 
 [gitlab镜像链接](http://www.turnkeylinux.org/gitlab)
@@ -22,21 +23,25 @@ woboq的x-block已可以工作；
 4.熟悉郭旭的docker创建和管理；
 
 ## <a name="4"> 20141229－MOOC课题交流 </a>
+
+上周总结: x-block:已有一个可以工作的code viewer模块；
+
 第三方登录选择:
 gmail
 qq
 微信
 
-x-block:已有一个可以工作的code viewer模块；
+gmail需要翻墙,微信python-social-auth暂无支持的文件,选取qq作为第三方登录
 
 下面的工作：
-配置用QQ账号进行edx的认证；
 
-在git上形成身份认证配置的帮助文档；
+1.配置用QQ账号进行edx的认证；
 
-给出一个有身份认证的code viewer的x-block模块；（张禹）
+2.在git上形成身份认证配置的帮助文档；
 
-给出一个有身份认证的docker的x-block模块，在第一次执行时建立git与edx的关联；（郭旭）
+3.给出一个有身份认证的code viewer的x-block模块；（张禹）
+
+4.给出一个有身份认证的docker的x-block模块，在第一次执行时建立git与edx的关联；（郭旭）
 
 ## <a name="3"> 20141222－MOOC课题交流 </a>
 
