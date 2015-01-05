@@ -47,11 +47,11 @@ gmail需要翻墙,微信python-social-auth暂无支持的文件,选取qq作为�
 
 1.代码浏览的处理过程：
 
-    1.下载代码
+    1.    下载代码
 
-    2.生成浏览页面目录(需先生成编译命令的json文件)
+    2.    生成浏览页面目录(需先生成编译命令的json文件)
 
-    3.在服务器上存有浏览页面的目录
+    3.    在服务器上存有浏览页面的目录
 
     [代码浏览文件生成方法](https://github.com/xyongcn/code-     viewer/blob/master/decument_by_zyu/woboq%E5%AE%89%E8%A3%85.md)
 
