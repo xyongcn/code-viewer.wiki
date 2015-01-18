@@ -28,7 +28,7 @@ edx环境下的虚拟机监控：
 edx ip : http://192.168.1.43/
 
 公共账号(仅前台):
-用户名:zyu@163.com 密码:p@ssw0rd
+用户名:zyu@163.com 密码:
 
 全屏功能:
 全屏功能在Linux和windows上还有问题；
