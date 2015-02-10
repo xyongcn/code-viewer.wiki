@@ -80,7 +80,7 @@
 向勇:
     1)建一个gitlab的虚拟机，用作x-block的代码存储；
 
-    [gitlab镜像链接](http://www.turnkeylinux.org/gitlab)
+[gitlab镜像链接](http://www.turnkeylinux.org/gitlab)
 
     2)向勇找IP地址来做QQ的身份认证；
 
