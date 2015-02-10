@@ -78,6 +78,7 @@
 下面的工作：
 
 向勇:
+
     1)建一个gitlab的虚拟机，用作x-block的代码存储；
 
 [gitlab镜像链接](http://www.turnkeylinux.org/gitlab)
